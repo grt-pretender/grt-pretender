@@ -52,9 +52,14 @@ Here are some ideas to get you started:
 [kana-me](https://github.com/grt-pretender/kana-me/) | CLI quiz game for Learning Japanese Hiragana/Katakana in Go
 
 -->
+## Langs
+[multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - Multitran queries
+
 ## Other
 
 [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | Solutions mainly in Rust, Go, Python 
+
+[accelerated-cpp-solutions](https://github.com/grt-pretender/accelerated-cpp-solutions/) | Solutions for the exercises from "Accelerated C++"
 
 ![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)
 
