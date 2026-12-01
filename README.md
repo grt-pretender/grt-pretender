@@ -43,7 +43,7 @@ I am a musician, sound designer and audio software engineer
 [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | CLI tool for generating project templates (Rust)
 
 ### Audio
-[reaper-daw-plugins](https://github.com/grt-pretender/reaper-daw-plugins/) | My plugins for REAPER (jsfx, lua, rust)
+[lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | My plugins for REAPER (jsfx, lua, rust)
 
 [lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | My free sound effects libraries and packs
 
