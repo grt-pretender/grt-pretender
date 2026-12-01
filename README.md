@@ -40,7 +40,7 @@ I am a musician, sound designer and audio software engineer
 ### Rust/Go Ecosystem
 [randizer](https://github.com/grt-pretender/randizer/) | CLI tool for practicing improvisation (Go)
 
-[randizer](https://github.com/grt-pretender/randizer/) | CLI tool for generating project templates (Rust)
+[project-template-gen](https://github.com/grt-pretender/project-template-gen/) | CLI tool for generating project templates (Rust)
 
 ### Audio
 [reaper-daw-plugins](https://github.com/grt-pretender/reaper-daw-plugins/) | My plugins for REAPER (jsfx, lua, rust)
