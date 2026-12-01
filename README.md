@@ -32,31 +32,33 @@ I have recreated popular Python data science libraries from scratch in C++:
 ### Hi there, My name is Daria Mashkova 👋
 I am a musician, sound designer and audio software engineer 
 
-### 🚀 What I Do
-🧠 Interests: Coding, music.
-🌱 Focus: Audio programming, Developing audio plugins, Concurrency, AI.
-🛠️ Creator of: Tinycoder — High-Performant Local AI ecosystem.
+## 🚀 What I Do
+
+Focus: Audio programming, Developing audio plugins, Concurrency, Cloud computing, AI.
+
+Founder of: Lily Audio — music and sound design studio for video and theater.
+
+### Lily Audio
+[lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | Plugins for REAPER (jsfx, lua, rust)
+
+[lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | Free sound effects libraries and packs
 
 ### Rust/Go Ecosystem
 [randizer](https://github.com/grt-pretender/randizer/) | CLI tool for practicing improvisation (Go)
 
 [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | CLI tool for generating project templates (Rust)
 
-### Audio
-[lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | My plugins for REAPER (jsfx, lua, rust)
-
-[lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | My free sound effects libraries and packs
-
-## AI
+### AI
 [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - AI skill for Multitran queries
 
-## Other
+### Just for fun
 
 [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | Solutions mainly in Rust, Go, Python 
 
 [advent-of-code](https://github.com/grt-pretender/advent-of-code/) | Solutions mainly in Rust, Go, Python 
 
-## Collaboration & Contact
+
+### Collaboration & Contact
 Looking to collaborate on: AI-related projects and developer audio tools for DAW, audio plugins.
 
 
