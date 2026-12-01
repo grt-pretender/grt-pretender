@@ -45,7 +45,7 @@ I am a musician, sound designer and audio software engineer
 ### Audio
 [reaper-daw-plugins](https://github.com/grt-pretender/reaper-daw-plugins/) | My plugins for REAPER (jsfx, lua, rust)
 
-[atona](https://github.com/grt-pretender/atona) | My free sound effects libraries and packs
+[lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | My free sound effects libraries and packs
 
 ## AI
 [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - AI skill for Multitran queries
