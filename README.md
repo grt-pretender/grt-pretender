@@ -34,28 +34,24 @@ I am a musician, sound designer and audio software engineer
 
 ## 🚀 What I Do
 
-Focus: Audio programming, Developing audio plugins, Concurrency, AI.
+- Focus: Audio programming, Developing audio plugins, Concurrency, AI.
 
-Founder of: Lily Audio — music and sound design studio for video and theater.
+- Founder of: Lily Audio — music and sound design studio for video and theater.
 
 ### Lily Audio
-[lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | Plugins for REAPER (jsfx, Lua)
-
-[lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | Free sound effects libraries and packs
+- [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | Plugins for REAPER (jsfx, Lua)
+- [lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | Free sound effects libraries and packs
 
 ### Rust/Go Ecosystem
-[randizer](https://github.com/grt-pretender/randizer/) | CLI tool for practicing improvisation (Golang)
-
-[project-template-gen](https://github.com/grt-pretender/project-template-gen/) | CLI tool for generating project templates (Rust)
+- [randizer](https://github.com/grt-pretender/randizer/) | CLI tool for practicing improvisation (Golang)
+- [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | CLI tool for generating project templates (Rust)
 
 ### AI
 [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - AI skill for Multitran queries
 
 ### Just for fun
-
-[codewars-jam](https://github.com/grt-pretender/codewars-jam/) | 
-
-[advent-of-code](https://github.com/grt-pretender/advent-of-code/) | 
+- [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | 
+- [advent-of-code](https://github.com/grt-pretender/advent-of-code/) | 
 
 
 ### Collaboration & Contact
@@ -64,9 +60,9 @@ Looking to collaborate on: AI-related projects and audio tools for DAW, audio pl
 
 ![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)
 
+<!--
 [![Leetcode Stats](https://leetcard.jacoblin.cool/grt-pretender)](https://leetcode.com/grt-pretender)
 
-<!--
 ## TO DO AUDIO
 [atona](https://github.com/grt-pretender/atona) | Atonal wavetable generator
 [audio-prog](https://github.com/grt-pretender/audio-prog/) | Solutions for the exercises from The Audio Programming Book
