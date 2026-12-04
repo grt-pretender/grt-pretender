@@ -30,7 +30,7 @@ I have recreated popular Python data science libraries from scratch in C++:
 -->
 
 ### Hi there, My name is Daria Mashkova 👋
-I am a musician, sound designer and audio software engineer 
+I am a musician, sound designer and software engineer 
 
 ## 🚀 What I Do
 
@@ -47,7 +47,7 @@ I am a musician, sound designer and audio software engineer
 
 ### AI
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - AI skill for Multitran queries
-
+- [read-korean](https://github.com/grt-pretender/read-korean/) |  AI skill for reading and studying Korean
 ### Just for fun
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) 
 - [advent-of-code](https://github.com/grt-pretender/advent-of-code/) (Rust, Go) 
