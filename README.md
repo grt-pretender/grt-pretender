@@ -42,7 +42,6 @@ I am a musician, sound designer and software engineer
 - [lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | Free sound effects libraries and packs
 
 ### Rust/Go Ecosystem
-- [randizer](https://github.com/grt-pretender/randizer/) | CLI tool for practicing improvisation (Go)
 - [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | CLI tool for generating project templates (Rust)
 
 ### AI
@@ -82,6 +81,7 @@ Looking to collaborate on: AI-related projects and audio tools for DAW, audio pl
 [accelerated-cpp-solutions](https://github.com/grt-pretender/accelerated-cpp-solutions/) | Solutions for the exercises from "Accelerated C++" 
 
 ### TO DO Other projects
+- [randizer](https://github.com/grt-pretender/randizer/) | CLI tool for practicing improvisation (Go)
 [stm32-journey](https://github.com/grt-pretender/stm32-journey) | My study projects for STM32 Microcontroller
 [scrambling-jam](https://github.com/grt-pretender/scrambling-jam/) | Tool for translators/editors - Generating texts with mistakes
 [sport-scraper](https://github.com/grt-pretender/sport-scraper) | Jupyter Notebook for exploring sport TV channel playlist
