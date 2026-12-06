@@ -41,7 +41,7 @@ I am a musician / sound designer, translator and software engineer
 - [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | Plugins for REAPER (jsfx, Lua)
 - [lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | Free sound effects libraries and packs
 
-### Rust/Go Ecosystem
+### Rust Ecosystem
 - [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | CLI tool for generating project templates (Rust)
 
 ### AI
@@ -49,7 +49,7 @@ I am a musician / sound designer, translator and software engineer
 - [read-korean](https://github.com/grt-pretender/read-korean/) |  AI skill for reading and studying Korean
 ### Just for fun
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) 
-- [advent-of-code](https://github.com/grt-pretender/advent-of-code/) (Rust, Go) 
+- [advent-of-code](https://github.com/grt-pretender/advent-of-code/) (Rust, Lua) 
 
 
 ### Collaboration & Contact
