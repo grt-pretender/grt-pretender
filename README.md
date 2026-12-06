@@ -49,7 +49,7 @@ I am a musician / sound designer, translator and software engineer
 - [read-korean](https://github.com/grt-pretender/read-korean/) |  AI skill for reading and studying Korean
 ### Just for fun
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) 
-- [advent-of-code](https://github.com/grt-pretender/advent-of-code/) (Rust, Lua) 
+- [advent-of-code](https://github.com/grt-pretender/advent-of-code/)
 
 
 ### Collaboration & Contact
