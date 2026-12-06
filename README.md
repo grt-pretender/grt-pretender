@@ -46,7 +46,7 @@ I am a musician / sound designer, translator and software engineer
 
 ### AI
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - AI skill for Multitran queries
-- [read-japanese](https://github.com/grt-pretender/read-japanese/) |  AI skill for reading and studying Japanese
+- [read-korean](https://github.com/grt-pretender/read-korean/) |  AI skill for reading and studying Korean
 ### Just for fun
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) 
 - [advent-of-code](https://github.com/grt-pretender/advent-of-code/) (Rust, Go) 
