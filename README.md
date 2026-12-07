@@ -35,8 +35,8 @@ I have recreated popular Python data science libraries from scratch in C++:
 - Focus: Audio programming, Audio plugins development, Concurrency, AI.
 - Founder: Lily Audio — music and sound design studio for video and theater.
 
-### Collaboration & Contact
-Looking to collaborate on: AI-related projects and audio tools for DAW, audio plugins, modular synthesizers and so on.
+### Looking to collaborate on:
+AI-related projects and audio tools for DAW, audio plugins, modular synthesizers and so on.
 
 ### Lily Audio
 - [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | Plugins for REAPER (jsfx, Lua)
@@ -50,7 +50,6 @@ Looking to collaborate on: AI-related projects and audio tools for DAW, audio pl
 - [read-korean](https://github.com/grt-pretender/read-korean/) |  AI skill for reading and studying Korean
 
 ### Codewars
-All katas I've made, digital signal processing oriented
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've made, digital signal processing oriented
 
 ### Just for fun
