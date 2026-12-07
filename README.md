@@ -58,9 +58,9 @@ Looking to collaborate on: AI-related projects and audio tools for DAW, audio pl
 
 ![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)
 
-<!--
 [![Leetcode Stats](https://leetcard.jacoblin.cool/grt-pretender)](https://leetcode.com/grt-pretender)
 
+<!--
 ## TO DO AUDIO
 [atona](https://github.com/grt-pretender/atona) | Atonal wavetable generator
 [audio-prog](https://github.com/grt-pretender/audio-prog/) | Solutions for the exercises from The Audio Programming Book
