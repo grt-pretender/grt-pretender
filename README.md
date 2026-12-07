@@ -47,8 +47,12 @@ Looking to collaborate on: AI-related projects and audio tools for DAW, audio pl
 ### AI
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - AI skill for Multitran queries
 - [read-korean](https://github.com/grt-pretender/read-korean/) |  AI skill for reading and studying Korean
+
+### Codewars
+All katas I've made, digital signal processing oriented
+- [codewars-jam](https://github.com/grt-pretender/codewars-jam/)
+
 ### Just for fun
-- [codewars-jam](https://github.com/grt-pretender/codewars-jam/) 
 - [advent-of-code](https://github.com/grt-pretender/advent-of-code/)
 
 ![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)
