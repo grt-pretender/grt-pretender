@@ -29,7 +29,8 @@ passionate about mathematics, machine learning, and building high-performance to
 I have recreated popular Python data science libraries from scratch in C++:
 -->
 
-### Hi there, My name is Daria Mashkova 👋
+### Hi therе 👋
+- My name is Daria Mashkova. 
 - I am a musician / sound designer, translator and software engineer. 
 - Focus: Audio programming, Audio plugins development, Concurrency, AI.
 - Founder: Lily Audio — music and sound design studio for video and theater.
@@ -50,7 +51,7 @@ Looking to collaborate on: AI-related projects and audio tools for DAW, audio pl
 
 ### Codewars
 All katas I've made, digital signal processing oriented
-- [codewars-jam](https://github.com/grt-pretender/codewars-jam/)
+- [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've made, digital signal processing oriented
 
 ### Just for fun
 - [advent-of-code](https://github.com/grt-pretender/advent-of-code/)
