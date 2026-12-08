@@ -42,9 +42,10 @@ AI-related projects and audio tools for DAW, audio plugins, modular synthesizers
 - [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | Plugins for REAPER (jsfx, Lua)
 - [lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | Free sound effects libraries and packs
 
-### Rust Ecosystem
+### Rust / C++ Ecosystem
 - [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | CLI tool for generating project templates (Rust)
-
+- [orion-m42](https://github.com/grt-pretender/orion-m42/) | My study: Compiler for a subset of C written in C++
+- 
 ### AI
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - AI skill for Multitran queries
 - [read-korean](https://github.com/grt-pretender/read-korean/) |  AI skill for reading and studying Korean
