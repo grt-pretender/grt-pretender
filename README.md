@@ -45,7 +45,7 @@ AI-related projects and audio tools for DAW, audio plugins, modular synthesizers
 ### Rust / C++ Ecosystem
 - [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | CLI tool for generating project templates (Rust)
 - [orion-m42](https://github.com/grt-pretender/orion-m42/) | My study: Compiler for a subset of C written in C++
-- 
+
 ### AI
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - AI skill for Multitran queries
 - [read-korean](https://github.com/grt-pretender/read-korean/) |  AI skill for reading and studying Korean
@@ -58,9 +58,9 @@ AI-related projects and audio tools for DAW, audio plugins, modular synthesizers
 
 ![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)
 
-[![Leetcode Stats](https://leetcard.jacoblin.cool/grt-pretender)](https://leetcode.com/grt-pretender)
-
 <!--
+
+[![Leetcode Stats](https://leetcard.jacoblin.cool/grt-pretender)](https://leetcode.com/grt-pretender)
 
 [![Leetcode Stats](https://leetcard.jacoblin.cool/grt-pretender)](https://leetcode.com/grt-pretender)
 
