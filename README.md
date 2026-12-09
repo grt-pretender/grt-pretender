@@ -32,7 +32,7 @@ I have recreated popular Python data science libraries from scratch in C++:
 ### Hi therе 👋
 - My name is Daria Mashkova. 
 - I am a musician / sound designer, translator and software engineer. 
-- Focus: Audio programming, Sound synthesis, AI, Embedded devices. 
+- Focus: Audio programming, Sound synthesis, AI, Linux, Embedded devices. 
 - Founder: Lily Audio — music and sound design studio fo video and theater.
 
 ### Looking to collaborate on:
