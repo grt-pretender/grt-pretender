@@ -32,7 +32,7 @@ I have recreated popular Python data science libraries from scratch in C++:
 ### Hi therе 👋
 - My name is Daria Mashkova. 
 - I am a musician / sound designer, translator and software engineer. 
-- Focus: Audio programming, Concurrency, AI, Embedded devices
+- Focus: Audio programming, Concurrency, AI, Embedded devices. 
 - Founder: Lily Audio — music and sound design studio for video and theater.
 
 ### Looking to collaborate on:
@@ -48,7 +48,6 @@ AI-related projects and audio tools for DAW, audio plugins, modular synthesizers
 
 ### AI
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - AI skill for Multitran queries
-- [read-korean](https://github.com/grt-pretender/read-korean/) |  AI skill for reading and studying Korean
 
 ### Codewars
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
@@ -84,6 +83,8 @@ AI-related projects and audio tools for DAW, audio plugins, modular synthesizers
 [accelerated-cpp-solutions](https://github.com/grt-pretender/accelerated-cpp-solutions/) | Solutions for the exercises from "Accelerated C++" 
 
 ### TO DO Other projects
+- [read-korean](https://github.com/grt-pretender/read-korean/) |  AI skill for reading and studying Korean
+
 - [randizer](https://github.com/grt-pretender/randizer/) | CLI tool for practicing improvisation (Go)
 [stm32-journey](https://github.com/grt-pretender/stm32-journey) | My study projects for STM32 Microcontroller
 [scrambling-jam](https://github.com/grt-pretender/scrambling-jam/) | Tool for translators/editors - Generating texts with mistakes
