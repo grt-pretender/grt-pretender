@@ -46,10 +46,8 @@ AI-related projects, tools for DAW, audio plugins, modular synthesizers, Linux, 
 - [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | CLI tool for generating project templates (Rust)
 - [orion-m42](https://github.com/grt-pretender/orion-m42/) | My study: Compiler for a subset of C written in C++
 
-### AI
+### Other
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - AI skill for Multitran queries
-
-### Codewars
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
 
 ### Just for fun
