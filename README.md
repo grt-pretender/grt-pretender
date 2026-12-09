@@ -51,7 +51,7 @@ AI-related projects and audio tools for DAW, audio plugins, modular synthesizers
 - [read-korean](https://github.com/grt-pretender/read-korean/) |  AI skill for reading and studying Korean
 
 ### Codewars
-- [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've made, digital signal processing oriented
+- [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
 
 ### Just for fun
 - [advent-of-code](https://github.com/grt-pretender/advent-of-code/)
