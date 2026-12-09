@@ -35,9 +35,6 @@ I have recreated popular Python data science libraries from scratch in C++:
 - Focus: Audio programming, Sound synthesis, AI, Linux, Embedded devices. 
 - Founder: Lily Audio — music and sound design studio fo video and theater.
 
-### Looking to collaborate on:
-AI-related projects, tools for DAW, audio plugins, modular synthesizers, Linux, embedded devices. 
-
 ### Lily Audio
 - [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | Plugins for REAPER (jsfx, Lua)
 - [lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | Free sound effects libraries and packs
@@ -49,9 +46,10 @@ AI-related projects, tools for DAW, audio plugins, modular synthesizers, Linux, 
 ### Other
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - AI skill for Multitran queries
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
+- [advent-of-code](https://github.com/grt-pretender/advent-of-code/) | Solutions in Rust and C++
 
-### Just for fun
-- [advent-of-code](https://github.com/grt-pretender/advent-of-code/)
+### Looking to collaborate on:
+AI-related projects, tools for DAW, audio plugins, modular synthesizers, Linux, embedded devices. 
 
 ![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)
 
@@ -68,7 +66,8 @@ AI-related projects, tools for DAW, audio plugins, modular synthesizers, Linux, 
 [note2freq2midi](https://github.com/grt-pretender/note2freq2midi/) | Simple note, frequency, MIDI conversion + QWERTY keyboard numbers
 [pure-data-sfx](https://github.com/grt-pretender/pure-data-sfx/) | Pure data patches
 [farnell-designing-sound](https://github.com/grt-pretender/farnell-designing-sound/) | Exercises from Andy Farnell's "Designing sound"
-[dsp-lyons](https://github.com/grt-pretender/dsp-lyons/) | Code for ''Understanding Digital Signal Processing'' by Richard Lyons
+[dsp-lyons](https://github.com/grt-pretender/dsp-lyons/) | Code for ''Understanding Digit
+al Signal Processing'' by Richard Lyons
 [pd-ex](https://github.com/grt-pretender/pd-ex/) | Useful Pure Data Externals 
 [specky](https://github.com/grt-pretender/specky/) | Time & audio spectrum analyzer for sound design
 
