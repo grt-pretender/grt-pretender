@@ -32,11 +32,11 @@ I have recreated popular Python data science libraries from scratch in C++:
 ### Hi therе 👋
 - My name is Daria Mashkova. 
 - I am a musician / sound designer, translator and software engineer. 
-- Focus: Audio programming, Audio plugins development, Concurrency, AI.
+- Focus: Audio programming, Concurrency, AI, Embedded devices
 - Founder: Lily Audio — music and sound design studio for video and theater.
 
 ### Looking to collaborate on:
-AI-related projects and audio tools for DAW, audio plugins, modular synthesizers and so on.
+AI-related projects and audio tools for DAW, audio plugins, modular synthesizers, embedded devices and so on.
 
 ### Lily Audio
 - [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | Plugins for REAPER (jsfx, Lua)
