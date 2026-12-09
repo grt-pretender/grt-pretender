@@ -36,7 +36,7 @@ I have recreated popular Python data science libraries from scratch in C++:
 - Founder: Lily Audio — music and sound design studio fo video and theater.
 
 ### Looking to collaborate on:
-AI-related projects, tools for DAW, audio plugins, modular synthesizers, embedded devices, astronomy. 
+AI-related projects, tools for DAW, audio plugins, modular synthesizers, Linux, embedded devices. 
 
 ### Lily Audio
 - [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | Plugins for REAPER (jsfx, Lua)
