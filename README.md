@@ -36,21 +36,21 @@ I have recreated popular Python data science libraries from scratch in C++:
 - Founder: Lily Audio — music and sound design studio for video and theater.
 
 ### Lily Audio
-- [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | Plugins for REAPER (jsfx, Lua)
+- [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | Audio plugins for REAPER (jsfx, Lua)
 - [lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | Free sound effects libraries and packs
 - [atona](https://github.com/grt-pretender/atona) | Atonal wavetable generator
 
 ### Rust / C++ Ecosystem
 - [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | CLI tool for generating project templates (Rust)
+- [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - Multitran queries (Rust) 
 - [orion-m42](https://github.com/grt-pretender/orion-m42/) | My study: Compiler for a subset of C written in C++
 
 ### Other
-- [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - AI skill for Multitran queries
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
 - [advent-of-code](https://github.com/grt-pretender/advent-of-code/) | Solutions in Rust and C++
 
 ### Looking to collaborate on:
-AI-related projects, tools for DAW, audio plugins, modular synthesizers, Linux, embedded devices. 
+Tools for DAW, audio plugins, modular synthesizers, Linux, embedded devices. 
 
 ![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)
 
