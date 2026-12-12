@@ -32,7 +32,7 @@ I have recreated popular Python data science libraries from scratch in C++:
 ### Hi therе 👋
 - My name is Daria Mashkova. 
 - I am a musician / sound designer, translator and software engineer. 
-- Focus: Audio programming, Sound synthesis, AI, Linux, Embedded devices. 
+- Focus: Audio programming, Sound synthesis, AI, Linux. 
 - Founder: Lily Audio — music and sound design studio for video and theater.
 
 ### Lily Audio
@@ -50,7 +50,7 @@ I have recreated popular Python data science libraries from scratch in C++:
 - [advent-of-code](https://github.com/grt-pretender/advent-of-code/) | Solutions in Rust and C++
 
 ### Looking to collaborate on:
-Tools for DAW, audio plugins, modular synthesizers, Linux, embedded devices. 
+Tools for DAW, audio plugins, modular synthesizers, Linux. 
 
 ![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)
 
