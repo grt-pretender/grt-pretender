@@ -42,7 +42,7 @@ I have recreated popular Python data science libraries from scratch in C++:
 
 ### Rust / C++ Ecosystem
 - [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | CLI tool for generating project templates (Rust)
-- [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Tool for translators/editors - Multitran queries (Rust) 
+- [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | CLI tool for translators/editors - Multitran queries (Go) 
 - [orion-m42](https://github.com/grt-pretender/orion-m42/) | My study: Compiler for a subset of C written in C++
 
 ### Other
