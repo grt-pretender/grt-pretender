@@ -52,13 +52,11 @@ I have recreated popular Python data science libraries from scratch in C++:
 ### Looking to collaborate on:
 Tools for DAW, audio plugins, modular synthesizers, Linux. 
 
-![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)
-
 [![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)](https://www.codewars.com/users/grt-pretender) 
 
 
 <!--
-
+![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)
 [![Leetcode Stats](https://leetcard.jacoblin.cool/grt-pretender)](https://leetcode.com/grt-pretender)
 
 [![Leetcode Stats](https://leetcard.jacoblin.cool/grt-pretender)](https://leetcode.com/grt-pretender)
