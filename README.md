@@ -54,6 +54,9 @@ Tools for DAW, audio plugins, modular synthesizers, Linux.
 
 ![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)
 
+[![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)](https://www.codewars.com/users/grt-pretender) 
+
+
 <!--
 
 [![Leetcode Stats](https://leetcard.jacoblin.cool/grt-pretender)](https://leetcode.com/grt-pretender)
