@@ -46,7 +46,7 @@ I have recreated popular Python data science libraries from scratch in C++:
 
 ### Other
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
-- [advent-of-code](https://github.com/grt-pretender/advent-of-code/) | Solutions in Rust and C++
+- [advent-of-code](https://github.com/grt-pretender/advent-of-code/) | Solutions in Rust and Go
 
 ### Looking to collaborate on:
 Tools for DAW, audio plugins, modular synthesizers, Linux drivers and apps. 
