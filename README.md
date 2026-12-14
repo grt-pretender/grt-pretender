@@ -43,14 +43,13 @@ I have recreated popular Python data science libraries from scratch in C++:
 ### Terminal CLIs, Rust / Go Ecosystem
 - [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | Rust CLI tool for generating project templates
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Go CLI tool for translators/editors - Multitran queries 
-- [orion-m42](https://github.com/grt-pretender/orion-m42/) | My study: Compiler for a subset of C written in C++
 
 ### Other
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
 - [advent-of-code](https://github.com/grt-pretender/advent-of-code/) | Solutions in Rust and C++
 
 ### Looking to collaborate on:
-Tools for DAW, audio plugins, modular synthesizers, Linux. 
+Tools for DAW, audio plugins, modular synthesizers, Linux drivers and apps. 
 
 [![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)](https://www.codewars.com/users/grt-pretender) 
 
@@ -79,6 +78,7 @@ al Signal Processing'' by Richard Lyons
 [korean-sent-analyzer](https://github.com/grt-pretender/korean-sent-analyzer/) | Script for Korean sentence parsing & creating exercises
 
 ## TO DO Courses, learning
+[orion-m42](https://github.com/grt-pretender/orion-m42/) | My study: Compiler for a subset of C written in C++
 [accelerated-cpp-solutions](https://github.com/grt-pretender/accelerated-cpp-solutions/) | Solutions for the exercises from "Accelerated C++" 
 
 ### TO DO Other projects
