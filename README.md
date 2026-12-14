@@ -32,7 +32,7 @@ I have recreated popular Python data science libraries from scratch in C++:
 ### Hi therе 👋
 - My name is Daria Mashkova. 
 - I am a musician / sound designer, translator and software engineer. 
-- Focus: Audio programming, Sound synthesis, AI, Linux. 
+- Focus: Audio programming, Sound synthesis, AI agents, Linux. 
 - Founder: Lily Audio — music and sound design studio for video and theater.
 
 ### Lily Audio
@@ -49,7 +49,7 @@ I have recreated popular Python data science libraries from scratch in C++:
 - [advent-of-code](https://github.com/grt-pretender/advent-of-code/) | Solutions in Rust and Go
 
 ### Looking to collaborate on:
-Tools for DAW, audio plugins, modular synthesizers, Linux drivers and apps. 
+Tools for DAW, audio plugins, modular synthesizers, AI agents, Linux drivers and apps. 
 
 [![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)](https://www.codewars.com/users/grt-pretender) 
 
@@ -57,11 +57,9 @@ Tools for DAW, audio plugins, modular synthesizers, Linux drivers and apps.
 <!--
 ![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)
 [![Leetcode Stats](https://leetcard.jacoblin.cool/grt-pretender)](https://leetcode.com/grt-pretender)
-
 [![Leetcode Stats](https://leetcard.jacoblin.cool/grt-pretender)](https://leetcode.com/grt-pretender)
 
 ## TO DO AUDIO
-[atona](https://github.com/grt-pretender/atona) | Atonal wavetable generator
 [audio-prog](https://github.com/grt-pretender/audio-prog/) | Solutions for the exercises from The Audio Programming Book
 [vital-presets](https://github.com/grt-pretender/vital-presets/) | Custom presets for Vital synth
 [note2freq2midi](https://github.com/grt-pretender/note2freq2midi/) | Simple note, frequency, MIDI conversion + QWERTY keyboard numbers
