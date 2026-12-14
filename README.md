@@ -40,7 +40,7 @@ I have recreated popular Python data science libraries from scratch in C++:
 - [lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | Free sound effects libraries and packs
 - [atona](https://github.com/grt-pretender/atona) | Atonal wavetable generator
 
-### Rust / C++ Ecosystem
+### Terminal CLIs, Rust / C++ Ecosystem
 - [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | Rust CLI tool for generating project templates
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Go CLI tool for translators/editors - Multitran queries 
 - [orion-m42](https://github.com/grt-pretender/orion-m42/) | My study: Compiler for a subset of C written in C++
