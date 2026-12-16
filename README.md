@@ -14,8 +14,6 @@ Here are some ideas to get you started:
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&langs_count=8)
 -->
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=grt-pretender&langs_count=8)
-
 ### Hi therе 👋
 - My name is Daria Mashkova. 
 - I am a musician / sound designer, translator and software engineer. 
