@@ -50,7 +50,7 @@ I have recreated popular Python data science libraries from scratch in C++:
 
 ### My studies:
 - [reading-kernighan-ritchie](https://github.com/grt-pretender/reading-kernighan-ritchie/) | Solutions to exercises from The C Programming Language
-- [orion-m42](https://github.com/grt-pretender/orion-m42/) | My study: Compiler for a subset of C written in C++
+- [orion-m42](https://github.com/grt-pretender/orion-m42/) | Compiler for a subset of C written in C++
 
 [![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)](https://www.codewars.com/users/grt-pretender) 
 
