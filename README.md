@@ -32,7 +32,7 @@ I have recreated popular Python data science libraries from scratch in C++:
 ### Hi therе 👋
 - My name is Daria Mashkova. 
 - I am a musician / sound designer, translator and software engineer. 
-- Focus: Audio programming, Sound synthesis, AI agents, Linux. 
+- Focus: Audio programming, Sound synthesis, AI Agents, Game emulators, Linux. 
 - Founder: Lily Audio — music and sound design studio for video and theater.
 
 ### Lily Audio
@@ -48,8 +48,9 @@ I have recreated popular Python data science libraries from scratch in C++:
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
 - [advent-of-code](https://github.com/grt-pretender/advent-of-code/) | Solutions in Rust and Go
 
-### Looking to collaborate on:
-Tools for DAW, audio plugins, modular synthesizers, AI agents, Linux drivers and apps. 
+### My studies:
+- [reading-kernighan-ritchie](https://github.com/grt-pretender/reading-kernighan-ritchie/) | Solutions to exercises from The C Programming Language
+- [orion-m42](https://github.com/grt-pretender/orion-m42/) | My study: Compiler for a subset of C written in C++
 
 [![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)](https://www.codewars.com/users/grt-pretender) 
 
@@ -81,7 +82,6 @@ al Signal Processing'' by Richard Lyons
 
 ### TO DO Other projects
 - [read-korean](https://github.com/grt-pretender/read-korean/) |  AI skill for reading and studying Korean
-
 - [randizer](https://github.com/grt-pretender/randizer/) | CLI tool for practicing improvisation (Go)
 [stm32-journey](https://github.com/grt-pretender/stm32-journey) | My study projects for STM32 Microcontroller
 [scrambling-jam](https://github.com/grt-pretender/scrambling-jam/) | Tool for translators/editors - Generating texts with mistakes
