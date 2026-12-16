@@ -44,7 +44,7 @@ I have recreated popular Python data science libraries from scratch in C++:
 - [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | Rust CLI tool for generating project templates
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Go CLI tool for translators/editors - Multitran queries 
 
-### Other
+### Just for fun
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
 - [advent-of-code](https://github.com/grt-pretender/advent-of-code/) | Solutions in Rust and Go
 
