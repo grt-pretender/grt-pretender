@@ -12,22 +12,9 @@ Here are some ideas to get you started:
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=grt-pretender&hide_progress=true&hide=matlab)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=grt-pretender&langs_count=6&hide=matlab)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&langs_count=8)
-
-[![Leetcode Stats](https://leetcard.jacoblin.cool/grt-pretender)](https://leetcode.com/grt-pretender)
-![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large) 
-![techstack logo](https://readme-components.vercel.app/api?component=logo&logo=go&fill=linear-gradient%2862deg%2C%20%238EC5FC%200%25%2C%20%23E0C3FC%20100%25%29%3B%0A)
-![techstack logo](https://readme-components.vercel.app/api?component=logo&logo=c&fill=linear-gradient%2862deg%2C%20%238EC5FC%200%25%2C%20%23E0C3FC%20100%25%29%3B%0A)
-![techstack logo](https://readme-components.vercel.app/api?component=logo&logo=python&fill=linear-gradient%2862deg%2C%20%238EC5FC%200%25%2C%20%23E0C3FC%20100%25%29%3B%0A)
-![techstack logo](https://readme-components.vercel.app/api?component=logo&logo=typescript&fill=linear-gradient%2862deg%2C%20%238EC5FC%200%25%2C%20%23E0C3FC%20100%25%29%3B%0A)
-[![techstack logo](https://readme-components.vercel.app/api?component=logo&logo=go)](https://github.com/harish-sethuraman/readme-components)
-[![techstack logo](https://readme-components.vercel.app/api?component=logo&logo=c)](https://github.com/harish-sethuraman/readme-components)
-[![techstack logo](https://readme-components.vercel.app/api?component=logo&logo=python)](https://github.com/harish-sethuraman/readme-components)
-[![techstack logo](https://readme-components.vercel.app/api?component=logo&logo=typescript)](https://github.com/harish-sethuraman/readme-components)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=grt-pretender&hide_progress=true) 
-[![Leetcode Stats](https://leetcard.jacoblin.cool/grt-pretender)](https://leetcode.com/grt-pretender)
-passionate about mathematics, machine learning, and building high-performance tools.
-I have recreated popular Python data science libraries from scratch in C++:
 -->
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=grt-pretender&langs_count=8)
 
 ### Hi therе 👋
 - My name is Daria Mashkova. 
@@ -44,13 +31,13 @@ I have recreated popular Python data science libraries from scratch in C++:
 - [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | Rust CLI tool for generating project templates
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Go CLI tool for translators/editors - Multitran queries 
 
+### My studies
+- [reading-kernighan-ritchie](https://github.com/grt-pretender/reading-kernighan-ritchie/) | Solutions to exercises from The C Programming Language
+- [well-its-chip-8](https://github.com/grt-pretender/well-its-chip-8/) | My version of CHIP-8 emulator / interpreter in Rust
+
 ### Just for fun
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
 - [advent-of-code](https://github.com/grt-pretender/advent-of-code/) | Solutions in Rust and Go
-
-### My studies:
-- [reading-kernighan-ritchie](https://github.com/grt-pretender/reading-kernighan-ritchie/) | Solutions to exercises from The C Programming Language
-- [well-its-chip-8](https://github.com/grt-pretender/well-its-chip-8/) | My version of CHIP-8 emulator / interpreter in Rust
 
 [![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)](https://www.codewars.com/users/grt-pretender) 
 
