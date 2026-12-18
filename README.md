@@ -30,8 +30,9 @@ Here are some ideas to get you started:
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Go CLI tool for translators/editors - Multitran queries 
 
 ### My studies
-- [reading-kernighan-ritchie](https://github.com/grt-pretender/reading-kernighan-ritchie/) | Solutions to exercises from The C Programming Language
-- [well-its-chip-8](https://github.com/grt-pretender/well-its-chip-8/) | My version of CHIP-8 emulator / interpreter in Rust
+- [well-its-chip-8](https://github.com/grt-pretender/well-its-chip-8/) | My CHIP-8 emulator / interpreter in Rust
+- [well-its-ay-3-8910](https://github.com/grt-pretender/well-its-ay-3-8910/) | My emulator of AY-3-8910 sound generator
+- [reading-kernighan-ritchie](https://github.com/grt-pretender/reading-kernighan-ritchie/) | Solutions to exercises from The C Programming Language 
 
 ### Just for fun
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
