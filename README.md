@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 - Founder: Lily Audio — music and sound design studio for video and theater.
 
 ### Lily Audio
-- [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | Audio plugins for REAPER
+- [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | My audio plugins for REAPER
 - [lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | Free sound effects libraries and packs
 - [atona](https://github.com/grt-pretender/atona) | Atonal wavetable generator
 
