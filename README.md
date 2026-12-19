@@ -14,11 +14,10 @@ Here are some ideas to get you started:
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&langs_count=8)
 -->
 
-### Hi therе 👋
-- My name is Daria Mashkova. 
-- I am a musician / sound designer, translator and software engineer. 
-- Focus: Audio programming, Sound synthesis, Emulators, Retro games, AI Agents, Linux. 
+### Hi therе. My name is Daria Mashkova. 👋
+- I am a musician / sound designer, translator and software engineer.
 - Founder: Lily Audio — music and sound design studio for video and theater.
+- Focus: Audio programming, Sound synthesis, Emulators, Retro games, AI Agents, Linux. 
 
 ### Lily Audio
 - [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | My audio plugins for REAPER
