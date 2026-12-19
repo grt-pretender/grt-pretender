@@ -31,7 +31,7 @@ Here are some ideas to get you started:
 ### Emulators
 - [well-its-chip-8](https://github.com/grt-pretender/well-its-chip-8/) | My CHIP-8 emulator / interpreter in Rust
 - [well-its-ay-3-8910](https://github.com/grt-pretender/well-its-ay-3-8910/) | My emulator of AY-3-8910 sound generator
-- [reading-kernighan-ritchie](https://github.com/grt-pretender/reading-kernighan-ritchie/) | Solutions to exercises from The C Programming Language 
+- [reading-kernighan-ritchie](https://github.com/grt-pretender/reading-kernighan-ritchie/) | The C Programming Language: solutions to exercises 
 
 ### Just for fun
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
