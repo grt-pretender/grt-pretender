@@ -31,7 +31,7 @@ Here are some ideas to get you started:
 ### Emulators
 - [well-its-chip-8](https://github.com/grt-pretender/well-its-chip-8/) | My CHIP-8 emulator / interpreter in Rust
 - [well-its-ay-3-8910](https://github.com/grt-pretender/well-its-ay-3-8910/) | My emulator of AY-3-8910 sound generator
-- [reading-kernighan-ritchie](https://github.com/grt-pretender/reading-kernighan-ritchie/) | The C Programming Language: solutions to exercises 
+- [accelerated-cpp-solutions](https://github.com/grt-pretender/accelerated-cpp-solutions/) | Accelerated C++: solutions to exercises
 
 ### Just for fun
 - [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
@@ -62,6 +62,7 @@ al Signal Processing'' by Richard Lyons
 [korean-sent-analyzer](https://github.com/grt-pretender/korean-sent-analyzer/) | Script for Korean sentence parsing & creating exercises
 
 ## TO DO Courses, learning
+[reading-kernighan-ritchie](https://github.com/grt-pretender/reading-kernighan-ritchie/) | The C Programming Language: solutions to exercises
 [orion-m42](https://github.com/grt-pretender/orion-m42/) | My study: Compiler for a subset of C written in C++
 [accelerated-cpp-solutions](https://github.com/grt-pretender/accelerated-cpp-solutions/) | Solutions for the exercises from "Accelerated C++" 
 
