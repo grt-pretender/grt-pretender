@@ -27,8 +27,8 @@ Here are some ideas to get you started:
 ### Terminal CLIs, Emulators
 - [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | Rust CLI tool for generating project templates
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Go CLI tool for translators/editors - Multitran queries 
-- [well-its-chip-8](https://github.com/grt-pretender/well-its-chip-8/) | My CHIP-8 emulator / interpreter in C++
-- [well-its-ay-3-8910](https://github.com/grt-pretender/well-its-ay-3-8910/) | My emulator of AY-3-8910 sound generator
+- [well-its-chip-8](https://github.com/grt-pretender/well-its-chip-8/) | My CHIP-8 emulator / interpreter in Rust
+- [well-its-ay-3-8910](https://github.com/grt-pretender/well-its-ay-3-8910/) | My C++ emulator of AY-3-8910 sound generator
 - [accelerated-cpp-solutions](https://github.com/grt-pretender/accelerated-cpp-solutions/) | Accelerated C++: solutions to exercises
 
 ### Just for fun
