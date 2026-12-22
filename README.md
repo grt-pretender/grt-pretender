@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 ### Hi therе. My name is Daria Mashkova. 👋
 - I am a musician / sound designer, translator and software engineer.
 - Founder: Lily Audio — music and sound design studio for video and theater.
-- Focus: Audio programming, Sound synthesis, Emulators, Retro games, AI Agents, Linux. 
+- Focus: Audio programming, Sound synthesis, Emulators, Robotics, Retro games, Linux. 
 
 ### Lily Audio
 - [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | My audio plugins for REAPER
