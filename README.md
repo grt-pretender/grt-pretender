@@ -28,11 +28,12 @@ Here are some ideas to get you started:
 ### Terminal CLIs, Emulators
 - [well-its-chip-8](https://github.com/grt-pretender/well-its-chip-8/) | My CHIP-8 emulator / interpreter in Rust
 - [well-its-ay-3-8910](https://github.com/grt-pretender/well-its-ay-3-8910/) | My C++ emulator of AY-3-8910 sound generator
-- [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | Rust CLI tool for generating project templates
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Go CLI tool for translators/editors - Multitran queries
+- [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | Rust CLI tool for generating project templates
 
 ### Just for fun
-- [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
+- [codewars-jam](https://githu
+- b.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
 - [advent-of-code](https://github.com/grt-pretender/advent-of-code/) | Solutions in Rust and Go
 
 [![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)](https://www.codewars.com/users/grt-pretender) 
