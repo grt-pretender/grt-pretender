@@ -23,7 +23,6 @@ Here are some ideas to get you started:
 - [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | My audio plugins for REAPER
 - [lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | Free sound effects libraries and packs
 - [ladder-me-moog](https://github.com/grt-pretender/ladder-me-moog) | My realization of Moog Ladder Filter
-- [atona](https://github.com/grt-pretender/atona) | Atonal wavetable generator
 
 ### Terminal CLIs, Emulators
 - [well-its-chip-8](https://github.com/grt-pretender/well-its-chip-8/) | My CHIP-8 emulator / interpreter in Rust
@@ -44,6 +43,7 @@ Here are some ideas to get you started:
 [![Leetcode Stats](https://leetcard.jacoblin.cool/grt-pretender)](https://leetcode.com/grt-pretender)
 
 ## TO DO AUDIO
+[atona](https://github.com/grt-pretender/atona) | Atonal wavetable generator
 [audio-prog](https://github.com/grt-pretender/audio-prog/) | Solutions for the exercises from The Audio Programming Book
 [vital-presets](https://github.com/grt-pretender/vital-presets/) | Custom presets for Vital synth
 [note2freq2midi](https://github.com/grt-pretender/note2freq2midi/) | Simple note, frequency, MIDI conversion + QWERTY keyboard numbers
