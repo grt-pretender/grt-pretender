@@ -22,10 +22,11 @@ Here are some ideas to get you started:
 ### Lily Audio
 - [lily-audio-reaper-plugins](https://github.com/grt-pretender/lily-audio-reaper-plugins/) | My audio plugins for REAPER
 - [lily-audio-free-libraries](https://github.com/grt-pretender/lily-audio-free-libraries) | Free sound effects libraries and packs
+- [ladder-me-moog](https://github.com/grt-pretender/ladder-me-moog) | My realization of Moog Ladder Filter
 - [atona](https://github.com/grt-pretender/atona) | Atonal wavetable generator
 
 ### Terminal CLIs, Emulators
-- [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | Rust CLI tool for generating project templates
+- [project-template-gen] (https://github.com/grt-pretender/project-template-gen/) | Rust CLI tool for generating project templates
 - [multitran-parser](https://github.com/grt-pretender/multitran-parser/) | Go CLI tool for translators/editors - Multitran queries 
 - [well-its-chip-8](https://github.com/grt-pretender/well-its-chip-8/) | My CHIP-8 emulator / interpreter in Rust
 - [well-its-ay-3-8910](https://github.com/grt-pretender/well-its-ay-3-8910/) | My C++ emulator of AY-3-8910 sound generator
