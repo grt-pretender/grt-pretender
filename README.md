@@ -32,8 +32,7 @@ Here are some ideas to get you started:
 - [project-template-gen](https://github.com/grt-pretender/project-template-gen/) | Rust CLI tool for generating project templates
 
 ### Just for fun
-- [codewars-jam](https://githu
-- b.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
+- [codewars-jam](https://github.com/grt-pretender/codewars-jam/) | All katas I've created, digital signal processing oriented
 - [advent-of-code](https://github.com/grt-pretender/advent-of-code/) | Solutions in Rust and Go
 
 [![codewars-stats](https://www.codewars.com/users/grt-pretender/badges/large)](https://www.codewars.com/users/grt-pretender) 
